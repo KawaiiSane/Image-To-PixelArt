@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --color-kinari: #faf6f0;
+  --color-shiro: #fffcf8;
+  --color-washi: #e5ddd3;
+  --color-sumi: #2b2520;
+  --color-sumi-muted: #6b6560;
+  --color-accent: #8b4512;
+  --color-accent-red: #b33a3a;
+  --color-ai: #4a6670;
+  --font-serif-jp: "Shippori Mincho", "Noto Serif JP", "Hiragino Mincho ProN",
+    "Yu Mincho", serif;
+  --font-sans: "Inter", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-kinari);
+  color: var(--color-sumi);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background-color: #e5ddd3;
+  color: var(--color-sumi);
+}
+
+.washi-texture {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+.vertical-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 0.2em;
+}
+
+.pixel-preview canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+input[type="range"] {
+  accent-color: var(--color-sumi);
+}
+
+details summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] summary .faq-chevron {
+  transform: rotate(180deg);
+}

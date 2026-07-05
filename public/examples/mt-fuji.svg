@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="fujiSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87ceeb"/>
+      <stop offset="100%" stop-color="#e8f4f8"/>
+    </linearGradient>
+    <linearGradient id="fujiSnow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c8d8e8"/>
+    </linearGradient>
+    <linearGradient id="fujiBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a6670"/>
+      <stop offset="100%" stop-color="#2d3e44"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#fujiSky)"/>
+  <polygon points="200,40 320,260 80,260" fill="url(#fujiBase)"/>
+  <polygon points="200,40 240,160 160,160" fill="url(#fujiSnow)"/>
+  <rect x="0" y="260" width="400" height="40" fill="#3d5a3d"/>
+  <ellipse cx="80" cy="250" rx="30" ry="20" fill="#2d4a2d"/>
+  <ellipse cx="320" cy="245" rx="35" ry="22" fill="#2d4a2d"/>
+  <circle cx="350" cy="50" r="25" fill="#fff8dc" opacity="0.9"/>
+</svg>
